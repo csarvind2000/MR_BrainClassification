@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pt
+*.pth
+*.npz
+
+# Virtual env
+env/
+venv/
+.venv/
+
+# Logs
+*.log
+logs/
+tensorboard/
+
+# Cache
+.cache/
+.temp/
+
+# Medical images
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.nrrd
+
+# Model / Feature files
+features.npy
+labels.npy
+features.csv
+labels.csv
+classifier.pkl
+scaler.pkl
+
+# MedicalNet pretrained weights
+MedicalNet/pretrain/*.pth
+MedicalNet/pretrain/*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
